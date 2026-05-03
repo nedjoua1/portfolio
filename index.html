@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nedjoua Berbara | AI Engineer</title>
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+/* ========== GLOBAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0b1220;
+  color: #e2e8f0;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+nav .logo {
+  font-weight: bold;
+  color: #60a5fa;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+/* ========== LAYOUT ========== */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 100px 20px 20px;
+}
+
+/* ========== HERO ========== */
+.hero {
+  text-align: center;
+  padding: 80px 30px;
+  border-radius: 20px;
+  background: radial-gradient(circle at top, #1e293b, #0b1220);
+  box-shadow: 0 0 40px rgba(96,165,250,0.15);
+}
+
+.hero h1 {
+  font-size: 3em;
+}
+
+.hero p {
+  color: #94a3b8;
+  margin-top: 10px;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3b82f6;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  transform: scale(1.05);
+  background: #2563eb;
+}
+
+/* ========== SECTIONS ========== */
+.section {
+  margin-top: 80px;
+}
+
+h2 {
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+  margin-bottom: 20px;
+}
+
+/* ========== CARDS ========== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+  backdrop-filter: blur(8px);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(59,130,246,0.2);
+}
+
+/* ========== PROJECTS ========== */
+.project {
+  background: rgba(30, 41, 59, 0.7);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(96,165,250,0.2);
+}
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  margin: 80px 0 20px;
+  color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Nedjoua AI</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero" data-aos="fade-down">
+  <h1>Nedjoua Berbara</h1>
+  <p>AI Engineer · Machine Learning · Computer Vision · NLP</p>
+  <p>I build intelligent systems that turn data into real-world impact.</p>
+  <a href="#projects">Explore My Work</a>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="section" data-aos="fade-up">
+  <h2>About Me</h2>
+  <p>
+    AI engineer focused on machine learning, NLP, and computer vision.
+    I design end-to-end intelligent systems from data to deployment.
+  </p>
+</div>
+
+<!-- SKILLS -->
+<div id="skills" class="section" data-aos="fade-up">
+  <h2>AI Expertise</h2>
+  <div class="grid">
+    <div class="card">Machine Learning</div>
+    <div class="card">Deep Learning</div>
+    <div class="card">Computer Vision</div>
+    <div class="card">NLP</div>
+  </div>
+</div>
+
+<!-- WORKFLOW -->
+<div class="section" data-aos="fade-right">
+  <h2>AI Workflow</h2>
+  <div class="grid">
+    <div class="card">Data Cleaning</div>
+    <div class="card">Feature Engineering</div>
+    <div class="card">Model Training</div>
+    <div class="card">Evaluation</div>
+    <div class="card">Optimization</div>
+    <div class="card">Deployment</div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<div id="projects" class="section" data-aos="fade-left">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Yield Prediction</h3>
+    <p>ML model for agricultural yield forecasting using remote sensing data.</p>
+  </div>
+
+  <div class="project">
+    <h3>Segmentation Model</h3>
+    <p>Computer vision model for agricultural image segmentation.</p>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section" data-aos="fade-up">
+  <h2>Contact</h2>
+  <p>Email: berbaranedjoua@gmail.com</p>
+  <p>Phone: 0799618184</p>
+</div>
+
+<footer>
+  © 2026 Nedjoua Berbara — AI Portfolio
+</footer>
+
+</div>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+  duration: 900,
+  once: true
+});
+</script>
+
+</body>
+</html>
